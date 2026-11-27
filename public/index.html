@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wheel & Glaze — Handmade Ceramics</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Instrument+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <span class="brand">Wheel & Glaze</span>
+  <button class="ghost" id="ordersBtn" hidden>Orders</button>
+  <button class="ghost" id="acct">Sign in</button>
+  <button class="btn" id="cartBtn">Cart (0)</button>
+</header>
+<section class="hero">
+  <h1>Ceramics thrown, glazed and fired in small batches.</h1>
+  <p>Every piece is made by hand in a single studio. Free shipping on orders over $75.</p>
+</section>
+<div class="bar" id="bar"></div>
+<main class="grid" id="grid"></main>
+
+<aside id="drawer" aria-label="Shopping cart">
+  <div><button class="x" id="closeCart" aria-label="Close cart">×</button><h2>Your cart</h2></div>
+  <div class="lines" id="lines"></div>
+  <div class="sum" id="sum"></div>
+  <button class="btn" id="checkout" style="margin-top:14px">Check out</button>
+</aside>
+
+<dialog id="authDlg">
+  <button class="x" data-close aria-label="Close">×</button>
+  <h2 id="authTitle">Sign in</h2>
+  <div class="tabs"><button class="chip" id="tabIn" aria-pressed="true">Sign in</button><button class="chip" id="tabUp" aria-pressed="false">Create account</button></div>
+  <div id="nameWrap" hidden><label>Name<input id="aName" autocomplete="name"></label></div>
+  <label>Email<input id="aEmail" type="email" autocomplete="email"></label>
+  <label>Password<input id="aPass" type="password" autocomplete="current-password"></label>
+  <p class="err" id="aErr" role="alert"></p>
+  <button class="btn" id="aGo" style="width:100%">Sign in</button>
+</dialog>
+
+<dialog id="payDlg">
+  <button class="x" data-close aria-label="Close">×</button>
+  <h2>Payment</h2>
+  <div id="payBody"></div>
+</dialog>
+
+<dialog id="ordersDlg">
+  <button class="x" data-close aria-label="Close">×</button>
+  <h2>Order history</h2>
+  <div id="ordersBody"></div>
+</dialog>
+
+<div class="toast" id="toast" hidden></div>
+<script src="script.js"></script>
+</body>
+</html>
